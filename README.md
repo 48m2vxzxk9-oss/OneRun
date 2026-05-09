@@ -1,6 +1,6 @@
 # OneRun
 OneRun Running App
-(https://github.com/user-attachments/files/27560020/PRIVACY_POLICY.md)
+(index.md)
 # OneRUN Privacy Policy
 
 **Effective date:** 8 May 2026
